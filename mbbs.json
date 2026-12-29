@@ -1,0 +1,181 @@
+{
+  "version": 1,
+  "course": {
+    "id": "mbbs",
+    "label": "Medical (MBBS)",
+    "icon": "🩺"
+  },
+  "years": {
+    "year_1": {
+      "label": "1st Year",
+      "phase": "Phase I",
+      "subjects": [
+        {
+          "id": "human-anatomy",
+          "name": "Human Anatomy",
+          "short": "Anatomy",
+          "icon": "🦴",
+          "color": "#EF4444"
+        },
+        {
+          "id": "physiology",
+          "name": "Physiology",
+          "short": "Physio",
+          "icon": "❤️",
+          "color": "#F97316"
+        },
+        {
+          "id": "biochemistry",
+          "name": "Biochemistry",
+          "short": "Biochem",
+          "icon": "🧪",
+          "color": "#EAB308"
+        }
+      ]
+    },
+    "year_2": {
+      "label": "2nd Year",
+      "phase": "Phase II",
+      "subjects": [
+        {
+          "id": "pathology",
+          "name": "Pathology",
+          "short": "Patho",
+          "icon": "🔬",
+          "color": "#8B5CF6"
+        },
+        {
+          "id": "pharmacology",
+          "name": "Pharmacology",
+          "short": "Pharma",
+          "icon": "💊",
+          "color": "#EC4899"
+        },
+        {
+          "id": "microbiology",
+          "name": "Microbiology",
+          "short": "Micro",
+          "icon": "🦠",
+          "color": "#22C55E"
+        }
+      ]
+    },
+    "year_3": {
+      "label": "3rd Year",
+      "phase": "Phase III Part I",
+      "subjects": [
+        {
+          "id": "forensic-medicine",
+          "name": "Forensic Medicine & Toxicology",
+          "short": "FMT",
+          "icon": "⚖️",
+          "color": "#64748B"
+        },
+        {
+          "id": "community-medicine",
+          "name": "Community Medicine",
+          "short": "PSM",
+          "icon": "🌍",
+          "color": "#14B8A6"
+        },
+        {
+          "id": "ophthalmology",
+          "name": "Ophthalmology",
+          "short": "Ophthal",
+          "icon": "👁️",
+          "color": "#3B82F6"
+        },
+        {
+          "id": "ent",
+          "name": "Otorhinolaryngology",
+          "short": "ENT",
+          "icon": "👂",
+          "color": "#F59E0B"
+        }
+      ]
+    },
+    "year_4": {
+      "label": "Final Year",
+      "phase": "Phase III Part II",
+      "subjects": [
+        {
+          "id": "general-medicine",
+          "name": "General Medicine",
+          "short": "Medicine",
+          "icon": "🩺",
+          "color": "#EF4444"
+        },
+        {
+          "id": "general-surgery",
+          "name": "General Surgery",
+          "short": "Surgery",
+          "icon": "🔪",
+          "color": "#DC2626"
+        },
+        {
+          "id": "obg",
+          "name": "Obstetrics & Gynaecology",
+          "short": "OBG",
+          "icon": "🤰",
+          "color": "#EC4899"
+        },
+        {
+          "id": "pediatrics",
+          "name": "Paediatrics",
+          "short": "Peds",
+          "icon": "👶",
+          "color": "#F472B6"
+        },
+        {
+          "id": "orthopaedics",
+          "name": "Orthopaedics",
+          "short": "Ortho",
+          "icon": "🦿",
+          "color": "#78716C"
+        },
+        {
+          "id": "dermatology",
+          "name": "Dermatology, Venereology & Leprosy",
+          "short": "Derma",
+          "icon": "🧴",
+          "color": "#FB923C"
+        },
+        {
+          "id": "psychiatry",
+          "name": "Psychiatry",
+          "short": "Psych",
+          "icon": "🧠",
+          "color": "#A855F7"
+        },
+        {
+          "id": "respiratory-medicine",
+          "name": "Respiratory Medicine",
+          "short": "Pulmo",
+          "icon": "🌬️",
+          "color": "#0D9488"
+        },
+        {
+          "id": "radiodiagnosis",
+          "name": "Radiodiagnosis",
+          "short": "Radio",
+          "icon": "☢️",
+          "color": "#334155"
+        },
+        {
+          "id": "anaesthesiology",
+          "name": "Anaesthesiology",
+          "short": "Anaesthesia",
+          "icon": "😴",
+          "color": "#06B6D4"
+        }
+      ]
+    }
+  },
+  "internship": {
+    "id": "internship",
+    "name": "Compulsory Rotating Internship",
+    "short": "Internship",
+    "icon": "🏥",
+    "color": "#0EA5E9"
+  }
+}
